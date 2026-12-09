@@ -22,8 +22,8 @@ func slice_practise() {
 	// -------------------------------------------------------------
 	// Initiate a 2D slice for let's say dynammic_programming
 	rows, cols := 3, 4
-	dp := make([][]int, rows)
+	dp := make([][]int, rows) // creates 3 rows
 	for i := range dp {
-		dp[i] = make([]int, cols)
+		dp[i] = make([]int, cols) // each row is now being assigned 4 items each
 	}
 }

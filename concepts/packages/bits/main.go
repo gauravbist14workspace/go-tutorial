@@ -8,7 +8,7 @@ import (
 /*
 * Inputs: 9: 1001 and 10: 1010
 * XOR operation: 1001 ^ 1010 = 0011 , XOR returns 1 only when different bits
-* Ouput: 2 bits are different
+* Output: 2 bits are different
  */
 func main() {
 	finalByte := uint(9 ^ 10)
